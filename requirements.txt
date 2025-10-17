@@ -1,6 +1,7 @@
 langchain_openai
 langchain_community
 langchain
+langgraph
 python-dotenv
 duckduckgo-search
 wikipedia
