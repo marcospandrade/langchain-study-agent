@@ -5,3 +5,7 @@ langgraph
 python-dotenv
 duckduckgo-search
 wikipedia
+chromadb
+langchain-text-splitters
+bs4
+langchainhub
